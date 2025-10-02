@@ -1,0 +1,1 @@
+Note: Google Maps, Firebase, BLE, and notifications require platform-specific setup in Android/iOS folders which is not generated here. See README for instructions.
